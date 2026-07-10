@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sai Chetana Parepalli — Interview Playbook · Ark Abroad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0e0a07;
+  --surface: #161008;
+  --surface-2: #1e1610;
+  --surface-3: #261e16;
+  --border: #302010;
+  --border-l: #402c18;
+  --terra: #d06848;
+  --terra-dim: #784028;
+  --terra-faint: #1e0e08;
+  --text: #f0e4d8;
+  --text-muted: #988070;
+  --text-dim: #504030;
+  --amber: #e0a030;
+  --amber-faint: #181008;
+  --amber-dim: #785010;
+  --teal: #28c8a0;
+  --teal-faint: #081a14;
+  --teal-dim: #0e6848;
+  --blue: #5898e0;
+  --blue-faint: #08101a;
+  --blue-dim: #203870;
+  --coral: #e85840;
+  --coral-faint: #200808;
+  --coral-dim: #782018;
+  --green: #50c870;
+  --green-faint: #081408;
+  --green-dim: #206028;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.65;display:flex;flex-direction:column;min-height:100vh;}
+
+/* HEADER */
+.header{background:var(--surface);border-bottom:1px solid var(--border);padding:24px 28px 20px;}
+.ark-tag{font-family:'DM Mono',monospace;font-size:10px;color:var(--terra);letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+.ark-tag::before{content:'';display:inline-block;width:22px;height:1px;background:var(--terra);}
+.header-name{font-family:'Syne',sans-serif;font-size:26px;font-weight:700;color:var(--text);margin-bottom:4px;}
+.header-sub{font-size:13px;color:var(--text-muted);margin-bottom:14px;}
+.meta-pills{display:flex;flex-wrap:wrap;gap:8px;}
+.meta-pill{font-family:'DM Mono',monospace;font-size:10px;padding:4px 10px;border-radius:4px;letter-spacing:.06em;}
+.mp-terra{background:var(--terra-faint);color:var(--terra);border:1px solid var(--terra-dim);}
+.mp-amber{background:var(--amber-faint);color:var(--amber);border:1px solid var(--amber-dim);}
+.mp-neutral{background:var(--surface-3);color:var(--text-muted);border:1px solid var(--border-l);}
+.mp-coral{background:var(--coral-faint);color:var(--coral);border:1px solid var(--coral-dim);}
+
+/* LAYOUT */
+.layout{display:flex;flex:1;}
+
+/* SIDEBAR */
+.sidebar{width:220px;min-width:220px;background:var(--surface);border-right:1px solid var(--border);padding:20px 0;position:sticky;top:0;height:100vh;overflow-y:auto;}
+.sidebar-label{font-family:'DM Mono',monospace;font-size:9px;color:var(--text-dim);letter-spacing:.12em;text-transform:uppercase;padding:0 16px 12px;}
+.nav-item{display:flex;align-items:flex-start;gap:10px;padding:10px 16px;cursor:pointer;border-left:2px solid transparent;transition:all .15s;}
+.nav-item:hover{background:var(--surface-2);}
+.nav-item.active{border-left-color:var(--terra);background:var(--terra-faint);}
+.nav-num{font-family:'DM Mono',monospace;font-size:10px;color:var(--terra-dim);min-width:18px;margin-top:2px;}
+.nav-item.active .nav-num{color:var(--terra);}
+.nav-text{font-size:12px;color:var(--text-muted);line-height:1.4;}
+.nav-item.active .nav-text{color:var(--text);}
+
+/* MAIN */
+.main{flex:1;padding:28px 32px;overflow-y:auto;}
+.panel{display:none;}
+.panel.active{display:block;}
+
+/* SECTION HEADER */
+.section-eyebrow{font-family:'DM Mono',monospace;font-size:10px;color:var(--terra);letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px;}
+.section-title{font-family:'Syne',sans-serif;font-size:22px;font-weight:700;color:var(--text);margin-bottom:6px;}
+.section-desc{font-size:14px;color:var(--text-muted);margin-bottom:24px;max-width:640px;line-height:1.7;}
+.divider{border:none;border-top:1px solid var(--border);margin:24px 0;}
+
+/* CARD */
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:16px;}
+.card-label{font-family:'DM Mono',monospace;font-size:9px;color:var(--text-dim);letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px;}
+
+/* BIZ GRID */
+.biz-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px;}
+.biz-card{background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:14px 16px;}
+.biz-card-label{font-family:'DM Mono',monospace;font-size:9px;color:var(--terra);letter-spacing:.10em;text-transform:uppercase;margin-bottom:8px;}
+.biz-card-text{font-size:13px;color:var(--text);line-height:1.65;}
+
+/* PITCH BLOCK */
+.pitch-block{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--terra);border-radius:0 8px 8px 0;padding:18px 20px;margin-bottom:16px;font-size:14px;line-height:1.8;color:var(--text);}
+.pitch-block p{margin-bottom:14px;}
+.pitch-block p:last-child{margin-bottom:0;}
+.fill{background:var(--terra-faint);color:var(--terra);border:1px dashed var(--terra-dim);border-radius:3px;padding:1px 6px;font-family:'DM Mono',monospace;font-size:11px;}
+
+/* CHECKLIST */
+.checklist-item{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);font-size:14px;color:var(--text);line-height:1.65;}
+.checklist-item:last-child{border-bottom:none;}
+.check-box{width:16px;height:16px;min-width:16px;border:1.5px solid var(--terra-dim);border-radius:3px;margin-top:3px;}
+.checklist-item strong{color:var(--text);}
+
+/* Q&A */
+.qa-item{padding:18px 0;border-bottom:1px solid var(--border);}
+.qa-item:last-child{border-bottom:none;}
+.q-label{font-family:'DM Mono',monospace;font-size:9px;color:var(--terra);letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px;}
+.q-text{font-family:'Syne',sans-serif;font-size:15px;font-weight:600;color:var(--text);margin-bottom:12px;line-height:1.4;}
+.a-text{font-size:14px;color:var(--text);line-height:1.8;background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--terra);border-radius:0 6px 6px 0;padding:14px 16px;}
+.a-text p{margin-bottom:10px;}
+.a-text p:last-child{margin-bottom:0;}
+
+/* OBJECTION CARDS */
+.objection-card{border:1px solid var(--border);border-radius:8px;margin-bottom:12px;overflow:hidden;}
+.obj-header{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;cursor:pointer;background:var(--surface-2);user-select:none;gap:12px;}
+.obj-title-wrap{display:flex;align-items:center;gap:10px;flex:1;min-width:0;}
+.obj-badge{font-family:'DM Mono',monospace;font-size:9px;padding:3px 8px;border-radius:3px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;flex-shrink:0;}
+.ob-coral{background:var(--coral-faint);color:var(--coral);border:1px solid var(--coral-dim);}
+.ob-amber{background:var(--amber-faint);color:var(--amber);border:1px solid var(--amber-dim);}
+.ob-blue{background:var(--blue-faint);color:var(--blue);border:1px solid var(--blue-dim);}
+.ob-teal{background:var(--teal-faint);color:var(--teal);border:1px solid var(--teal-dim);}
+.ob-green{background:var(--green-faint);color:var(--green);border:1px solid var(--green-dim);}
+.obj-q{font-size:14px;font-weight:500;color:var(--text);line-height:1.4;}
+.obj-chevron{color:var(--text-dim);font-size:11px;transition:transform .2s;flex-shrink:0;}
+.obj-header.open .obj-chevron{transform:rotate(180deg);}
+.obj-body{display:none;padding:18px 18px;background:var(--surface);border-top:1px solid var(--border);font-size:14px;color:var(--text);line-height:1.8;}
+.obj-body.open{display:block;}
+.obj-body p{margin-bottom:12px;}
+.obj-body p:last-child{margin-bottom:0;}
+
+/* TIP BOX */
+.tip{border-radius:6px;padding:12px 14px;font-size:13px;margin-top:14px;line-height:1.65;}
+.tip-terra{background:var(--terra-faint);color:var(--terra);border:1px solid var(--terra-dim);}
+.tip-amber{background:var(--amber-faint);color:var(--amber);border:1px solid var(--amber-dim);}
+.tip-coral{background:var(--coral-faint);color:var(--coral);border:1px solid var(--coral-dim);}
+.tip-teal{background:var(--teal-faint);color:var(--teal);border:1px solid var(--teal-dim);}
+.tip-green{background:var(--green-faint);color:var(--green);border:1px solid var(--green-dim);}
+.tip-blue{background:var(--blue-faint);color:var(--blue);border:1px solid var(--blue-dim);}
+.tip-label{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:5px;opacity:.75;}
+
+/* ASK ITEMS */
+.ask-item{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--border);}
+.ask-item:last-child{border-bottom:none;}
+.ask-num{font-family:'DM Mono',monospace;font-size:12px;color:var(--terra);min-width:24px;margin-top:2px;}
+.ask-q{font-size:14px;font-weight:500;color:var(--text);margin-bottom:6px;line-height:1.4;}
+.ask-why{font-size:13px;color:var(--text-muted);line-height:1.65;}
+
+/* NEVER ITEMS */
+.never-item{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px solid var(--border);font-size:14px;color:var(--text-muted);line-height:1.65;}
+.never-item:last-child{border-bottom:none;}
+.never-x{color:var(--coral);font-size:13px;margin-top:2px;flex-shrink:0;}
+
+/* CLOSE BLOCK */
+.close-block{background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:20px 22px;margin-bottom:16px;}
+.cb-label{font-family:'DM Mono',monospace;font-size:9px;color:var(--terra);letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px;}
+.cb-text{font-size:14px;color:var(--text);line-height:1.8;}
+.cb-text p{margin-bottom:14px;}
+.cb-text p:last-child{margin-bottom:0;}
+
+/* RULE ROW */
+.rule-row{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-bottom:1px solid var(--border);font-size:14px;color:var(--text);line-height:1.6;}
+.rule-row:last-child{border-bottom:none;}
+.rule-arrow{color:var(--terra);font-size:13px;margin-top:2px;flex-shrink:0;}
+
+/* MOBILE NAV */
+.mobile-nav{display:none;}
+
+@media (max-width:700px){
+  .layout{flex-direction:column;}
+  .sidebar{display:none;}
+  .mobile-nav{display:flex;overflow-x:auto;background:var(--surface);border-bottom:1px solid var(--border);padding:0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+  .mobile-nav::-webkit-scrollbar{display:none;}
+  .mob-nav-item{font-family:'DM Mono',monospace;font-size:10px;color:var(--text-muted);padding:12px 14px;white-space:nowrap;cursor:pointer;border-bottom:2px solid transparent;flex-shrink:0;}
+  .mob-nav-item.active{color:var(--terra);border-bottom-color:var(--terra);}
+  .main{padding:20px 16px;}
+  .biz-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="ark-tag">Ark Abroad · Interview Playbook · Generic — Estimating &amp; Construction Commercial</div>
+  <div class="header-name">Sai Chetana Parepalli</div>
+  <div class="header-sub">Estimator · Contract Administrator · Junior Engineer · Site Engineer · Cost Manager</div>
+  <div class="meta-pills">
+    <span class="meta-pill mp-terra">Estimator | Contract Administrator | Junior Engineer</span>
+    <span class="meta-pill mp-amber">Geelong / Melbourne, VIC</span>
+    <span class="meta-pill mp-neutral">Subclass 485 · Full Work Rights to 2029</span>
+    <span class="meta-pill mp-coral">⚑ Read Section 04 First</span>
+  </div>
+</div>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav">
+  <div class="mob-nav-item active" onclick="show('s01',this)">01 Market</div>
+  <div class="mob-nav-item" onclick="show('s02',this)">02 Pitch</div>
+  <div class="mob-nav-item" onclick="show('s03',this)">03 Q&amp;A</div>
+  <div class="mob-nav-item" onclick="show('s04',this)">04 Objections</div>
+  <div class="mob-nav-item" onclick="show('s05',this)">05 Prep Kit</div>
+  <div class="mob-nav-item" onclick="show('s06',this)">06 Ask These</div>
+  <div class="mob-nav-item" onclick="show('s07',this)">07 Close</div>
+</div>
+
+<!-- LAYOUT -->
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="sidebar-label">Sections</div>
+    <div class="nav-item active" onclick="show('s01',this)">
+      <span class="nav-num">01</span>
+      <span class="nav-text">Know Your Market</span>
+    </div>
+    <div class="nav-item" onclick="show('s02',this)">
+      <span class="nav-num">02</span>
+      <span class="nav-text">The Pitch</span>
+    </div>
+    <div class="nav-item" onclick="show('s03',this)">
+      <span class="nav-num">03</span>
+      <span class="nav-text">Common Q&amp;A</span>
+    </div>
+    <div class="nav-item" onclick="show('s04',this)">
+      <span class="nav-num">04</span>
+      <span class="nav-text">Objection Killers</span>
+    </div>
+    <div class="nav-item" onclick="show('s05',this)">
+      <span class="nav-num">05</span>
+      <span class="nav-text">Preparation Kit</span>
+    </div>
+    <div class="nav-item" onclick="show('s06',this)">
+      <span class="nav-num">06</span>
+      <span class="nav-text">Ask These</span>
+    </div>
+    <div class="nav-item" onclick="show('s07',this)">
+      <span class="nav-num">07</span>
+      <span class="nav-text">Close Strong</span>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="main">
+
+    <!-- ── SECTION 01 ── -->
+    <div id="s01" class="panel active">
+      <div class="section-eyebrow">Section 01</div>
+      <div class="section-title">Know Your Market</div>
+      <div class="section-desc">This playbook covers Estimating Cadet, Contract Administrator, Junior Engineer, and Site Engineer roles at Australian national and tier-2 building and civil contractors. Every interview uses the same market context — this section prepares you to walk in sounding informed about the employer type, not just the job title. Fill in the company-specific blanks from your own research the night before.</div>
+
+      <div class="biz-grid">
+        <div class="biz-card">
+          <div class="biz-card-label">Who You're Targeting</div>
+          <div class="biz-card-text">National and tier-2 Australian building contractors and civil infrastructure companies delivering commercial, industrial, residential, and public-sector projects across Victoria. These employers hire Estimating Cadets, Junior CAs, Graduate Engineers, and Site Engineers at entry level — typically with structured training under experienced senior staff and clear progression pathways into project commercial roles.</div>
+        </div>
+        <div class="biz-card">
+          <div class="biz-card-label">What They're Building Right Now</div>
+          <div class="biz-card-text">Victoria is in a sustained capital expenditure cycle: North East Link, Level Crossing Removal Projects, suburban commercial and industrial developments, and land subdivision in growth corridors from Geelong to Melbourne's outer ring. Civil and infrastructure contractors are carrying active pipelines. Estimating and CA support is in demand, and entry-level commercial roles are being filled — the market is live.</div>
+        </div>
+        <div class="biz-card">
+          <div class="biz-card-label">What They Value Most</div>
+          <div class="biz-card-text">Above everything else, Australian construction employers want evidence that a candidate can be trusted with money and documentation accuracy. Precise take-offs, clean procurement records, and the ability to challenge a subcontractor's numbers without backing down are what separate strong entry-level hires from weak ones. Employers also invest in structured learning — and they expect candidates to grow fast.</div>
+        </div>
+        <div class="biz-card">
+          <div class="biz-card-label">Culture Language — Mirror It</div>
+          <div class="biz-card-text">These phrases appear consistently across the roles you're targeting — use them in your answers naturally, not mechanically: <em>"accurate and buildable estimates," "quantity take-offs," "tender submissions," "variation claims," "subcontractor and supplier engagement," "structured learning and development," "collaborative team environment," "career progression pathways."</em></div>
+        </div>
+        <div class="biz-card">
+          <div class="biz-card-label">Team Structure You'll Enter</div>
+          <div class="biz-card-text">Estimating and CA teams at building contractors typically report to a Senior Estimator or Preconstruction Manager, with 2–4 senior staff mentoring cadets and juniors. Site Engineer roles sit under a Project Manager or Site Manager on active projects. In all cases: work is deadline-driven, accuracy is the baseline standard, and the first six months will be fast and high-feedback. You will be measured on your output quality early.</div>
+        </div>
+        <div class="biz-card">
+          <div class="biz-card-label">What These Roles Actually Involve</div>
+          <div class="biz-card-text">Estimating Cadets and Junior CAs spend most of their time on quantity take-offs from architectural and structural drawings using Bluebeam and CostX, preparing and issuing RFQs to subcontractors, reviewing returned pricing against budget, supporting variation claims with documented evidence, and maintaining procurement registers and cost reports. Site Engineers focus on drawing interpretation, material coordination, subcontractor supervision, and progress reporting against milestones.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">Script — "What Do You Know About Us?" — Customise This the Night Before</div>
+        <div class="pitch-block">
+          <p>From what I've researched, <span class="fill">[company name]</span> works across <span class="fill">[sectors from the JD — e.g. commercial, industrial, civil infrastructure]</span> and has a strong pipeline in Victoria right now. I understand <span class="fill">[a specific fact you found — a recent project, a growth signal, a team expansion]</span>, and that's part of what drew me to this role specifically.</p>
+          <p>The things that came through clearly in the role description — accuracy, collaborative delivery, and investing in people who are starting out in estimating — are exactly what I've been looking for. I'm not just trying to get into construction. I want to grow with a business that takes the commercial side seriously and builds junior staff into senior ones. From what I've read about <span class="fill">[company name]</span>, that's how you operate.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">4 Phrases to Mirror — Use These in Every Answer Where They Fit</div>
+        <div class="rule-row"><span class="rule-arrow">→</span><span><strong>"Accurate and buildable"</strong> — use this when explaining your QTO process or how you check your own work before submission.</span></div>
+        <div class="rule-row"><span class="rule-arrow">→</span><span><strong>"Career progression"</strong> — reference it when asked why you want this role or this employer specifically. Connect it to your deliberate move from JSW to Deakin.</span></div>
+        <div class="rule-row"><span class="rule-arrow">→</span><span><strong>"Structured learning and development"</strong> — tie this to your approach at JSW (promoted in 12 months) and your MCM (75.5 WAM while working). You've always learned under pressure.</span></div>
+        <div class="rule-row"><span class="rule-arrow">→</span><span><strong>"Collaborative team environment"</strong> — anchor this to the JSW cross-functional tendering work and the dental practice crisis resolution. Collaboration is demonstrable, not just claimable.</span></div>
+      </div>
+    </div>
+
+    <!-- ── SECTION 02 ── -->
+    <div id="s02" class="panel">
+      <div class="section-eyebrow">Section 02</div>
+      <div class="section-title">The Pitch</div>
+      <div class="section-desc">Your 60-second answer to "Tell me about yourself." Read this out loud until it sounds like you — not like something you memorised. The goal is confident and conversational, not rehearsed.</div>
+
+      <div class="card">
+        <div class="card-label">Your 60-Second Pitch — Read Out Loud, Practise Until It Flows</div>
+        <div class="pitch-block">
+          <p>I'm a civil engineer by training, and I completed my Master of Construction Management at Deakin University in Geelong — graduated in February this year with a 75.5 WAM, with High Distinctions in Industry Practice Planning, Construction Management Practice, and Construction Research Project. I'm also a VETASSESS Certified Construction Project Manager, which is a formal government-recognised skills assessment confirming that my Indian engineering background meets Australian industry standards.</p>
+          <p>Before coming to Australia, I worked at JSW — one of India's largest steel and infrastructure conglomerates — where I was promoted from Graduate Engineer Trainee to Assistant Manager for Procurement and Project Control within twelve months. In that role I was running the full procurement lifecycle independently: purchase requisitions, purchase orders, and over 200 service receipt notes through SAP and Ariba. I managed competitive tendering for more than ten specialist subcontractors, and I identified and corrected contractor over-billing that saved the company the equivalent of roughly twenty thousand Australian dollars.</p>
+          <p>Since relocating to Geelong for my degree, I've been working part-time in client operations at a local dental practice — which has given me two years of direct Australian workplace experience: stakeholder communication, data management, and high-volume process handling. The degree is done, the credential is confirmed, and I'm ready to bring the JSW commercial background and the Deakin MCM together in a first local construction role. The tools are in place — CostX, Bluebeam, SAP, Ariba, AutoCAD, Revit — and so is the commercial instinct.</p>
+          <p>I'm on a Subclass 485 Temporary Graduate visa with full working rights until 2029. I'm based in Geelong and happy to work in Melbourne. I'm ready to commit seriously from day one.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">Before You Walk In — Preparation Checklist</div>
+        <div class="checklist-item"><div class="check-box"></div><div>Research the company the night before — their active project types, recent pipeline, and any news. Have one specific fact ready to use in the Section 01 script. Generic "I know you're a great company" lands badly.</div></div>
+        <div class="checklist-item"><div class="check-box"></div><div>Practise your Bluebeam and CostX answers before you go in — Section 04 covers this. These tools will almost certainly come up, and your answer needs to be specific about what you can and can't do, not defensive or vague.</div></div>
+        <div class="checklist-item"><div class="check-box"></div><div>Know your JSW proof numbers cold: <strong>200+ SRNs settled, 10+ subcontractor tenders managed, AUD 18–27K saved through over-billing correction, 2.2-mile boundary wall delivered, 12-month promotion.</strong> These are your anchors — don't approximate them under pressure.</div></div>
+        <div class="checklist-item"><div class="check-box"></div><div>Have your Deakin transcript details ready — know which units map to estimating and procurement: Cost Planning, Strategic Construction Procurement, Industry Practice Planning, Construction Management Practice. Be ready to name a specific unit if asked about your academic background.</div></div>
+        <div class="checklist-item"><div class="check-box"></div><div>Prepare your visa answer cold — Section 04 has the full script. Visa questions are the highest-stakes moment in every interview for a 485 holder. Hesitation or hedging signals risk. Calm and specific signals confidence. Know it by heart.</div></div>
+      </div>
+    </div>
+
+    <!-- ── SECTION 03 ── -->
+    <div id="s03" class="panel">
+      <div class="section-eyebrow">Section 03</div>
+      <div class="section-title">Common Q&amp;A</div>
+      <div class="section-desc">The seven questions you will almost certainly face — answered in first person from your actual experience. These are written for construction commercial roles: estimating, contract administration, and site engineering. Read each answer out loud before the interview.</div>
+
+      <div class="card">
+
+        <div class="qa-item">
+          <div class="q-label">Q 01 — Opening</div>
+          <div class="q-text">Tell me about yourself.</div>
+          <div class="a-text">
+            <p>I'm a civil engineer by background, and I recently completed a Master of Construction Management at Deakin University in Geelong — graduated in February this year with a 75.5 WAM. I also hold a VETASSESS Certified Construction Project Manager credential, which formally assessed my Indian engineering background against Australian industry standards.</p>
+            <p>Before coming to Australia, I worked at JSW — one of India's largest infrastructure conglomerates — and was promoted from site engineer to Assistant Manager, Procurement and Project Control within twelve months. I ran the full procurement lifecycle there: purchase orders, service receipt notes, competitive tendering for more than ten subcontractors, and budget reconciliation. I identified contractor over-billing across 200-plus SRNs and corrected it, saving the company the equivalent of about twenty thousand Australian dollars.</p>
+            <p>Since relocating to Geelong for my degree, I've been working part-time in client operations while studying full-time. The tools and qualifications are now in place — CostX, Bluebeam, SAP, Ariba, AutoCAD — and I'm ready to commit to a first Australian construction role and build from here.</p>
+          </div>
+        </div>
+
+        <div class="qa-item">
+          <div class="q-label">Q 02 — Core Technical</div>
+          <div class="q-text">Walk me through how you approach a quantity take-off from a set of drawings.</div>
+          <div class="a-text">
+            <p>I start with a full read-through of the drawing set before I measure anything — architectural, structural, civil, specifications, and any schedules attached. I want to understand the full scope before I open the software, because the questions I don't ask at this stage are the ones that produce errors later. If something in the drawing set is unclear or inconsistent with the specification, I flag it before I start measuring rather than making an assumption that I'll need to correct at submission.</p>
+            <p>Once I have a clear picture of the scope, I work systematically element by element in Bluebeam or CostX — excavation, concrete, reinforcement, formwork, finishes, penetrations, whatever the trade scope requires. I don't jump between sections. At JSW, I was doing take-offs for large structural concrete packages — pours ranging from a hundred to a thousand cubic metres — and the discipline was purely sequential. You check each element against the drawing notes, the specification, and the schedule before you move to the next.</p>
+            <p>After the take-off is complete, I cross-check totals against any existing budget targets or benchmark rates before they go upward. At JSW, this is exactly how I identified the contractor over-billing — my independent estimate of what had been built didn't match what was being invoiced, so I raised it with documentation before sign-off. That habit is not optional for me — it's part of the take-off, not something added on at the end.</p>
+          </div>
+        </div>
+
+        <div class="qa-item">
+          <div class="q-label">Q 03 — Accuracy &amp; Standards</div>
+          <div class="q-text">How do you ensure accuracy in your estimates and procurement documentation before they go out?</div>
+          <div class="a-text">
+            <p>Accuracy for me is a process, not a personality trait. At JSW, I was reconciling over 200 service receipt notes through SAP and Ariba, and each one had to match the physical site progress before I approved it. The discipline was direct: my estimate of what the site had produced, compared to what the subcontractor invoiced. If they didn't match, it didn't move forward — and it was my responsibility to document why.</p>
+            <p>The specific check I run before anything leaves my desk is a rate sense-check against market benchmarks or previously approved rates. A wrong unit rate on a large-volume item compounds into a significant number fast. For tender submissions, I run a scope-coverage check page by page against the specification — confirming that every section has been priced, that exclusions are clearly noted, and that all assumptions are documented so there's no ambiguity at variation stage.</p>
+            <p>My Deakin Cost Planning unit reinforced this through a focus on documentation discipline — the principle that anything not written down is not defensible at contract review. I've carried that forward: if it's a decision that could be questioned later, it gets recorded at the time it's made, not reconstructed afterwards.</p>
+          </div>
+        </div>
+
+        <div class="qa-item">
+          <div class="q-label">Q 04 — Most Complex Project</div>
+          <div class="q-text">Tell me about your most complex or challenging project or piece of work.</div>
+          <div class="a-text">
+            <p>The project I point to is the 2.2-mile infrastructure boundary wall I delivered at JSW. I was the on-site technical representative from start to finish — reading structural drawings, coordinating concrete pours ranging from a hundred to a thousand cubic metres, and managing daily progress against a milestone schedule in a live heavy industrial zone with operational constraints around us the whole time.</p>
+            <p>What made it genuinely complex was the transition I went through halfway through my time at JSW. I was promoted and moved from site delivery to the commercial and procurement side of the same category of work. So I went from supervising the concrete pours and reading the drawings to managing the procurement lifecycle for the same trade packages — tendering the subcontractors, reconciling the SRNs, and holding the budget against what I knew from the site side the work actually cost to build. I could challenge a subcontractor's claim not just with a rate argument but with site data.</p>
+            <p>That dual perspective — knowing what's on the drawing and knowing what it costs to build it — is what I think makes my background directly useful in an estimating or CA role. I'm not someone who understands construction only from a spreadsheet. I understand it from the site up, and the commercial controls on top of that.</p>
+          </div>
+        </div>
+
+        <div class="qa-item">
+          <div class="q-label">Q 05 — Quality of Own Work</div>
+          <div class="q-text">How do you check the quality and accuracy of your own work before it goes out?</div>
+          <div class="a-text">
+            <p>I use a self-audit step before anything leaves my desk. For take-offs, that means checking the totals against the drawing quantities a second time — not just trusting the software output — and running a rate sense-check against benchmarks or previously approved rates. For procurement documents like purchase orders or SRNs, it means reconciling the physical site progress against what's being claimed before approval.</p>
+            <p>At JSW, the accountability was built into the system — SAP and Ariba create a complete audit trail, and every SRN I approved was traceable to me personally. That environment sharpened my checking habits quickly. I also developed the habit of printing and physically marking up documents before final approval, because it's easier to miss a number on screen than on paper.</p>
+            <p>At the dental practice, I managed 1,500 active patient records in D4W with zero billing errors across two years. Different stakes, same discipline: if accuracy is the standard you're held to, you build the checking step into the process permanently, not just when you feel uncertain. The check happens every time — not only when something looks wrong.</p>
+          </div>
+        </div>
+
+        <div class="qa-item">
+          <div class="q-label">Q 06 — Collaboration</div>
+          <div class="q-text">How do you work with subcontractors, suppliers, or non-specialist teams?</div>
+          <div class="a-text">
+            <p>The most important thing working with subcontractors is being specific upfront. Vague RFQs get vague pricing — and vague pricing creates problems at award and at variation. At JSW, when I was running the competitive tendering for ten-plus specialist subcontractors, I learned quickly that the clarity of the scope of works determines the quality of what comes back. I spent time making the pricing schedule structured enough that the comparison between bidders was straightforward rather than me having to reconcile incomparable quotes.</p>
+            <p>On the pushback side — which is a big part of contract administration — I challenged subcontractor claims multiple times. Not aggressively, but with documentation. I'd present my independent estimate alongside the site records and the SRN reconciliation. When the three sources pointed the same direction, the conversation was factual rather than confrontational, and the outcomes were almost always in the company's favour. That's how I saved the equivalent of twenty thousand Australian dollars — not through one argument, but through consistent documentation and the confidence to raise it.</p>
+            <p>With non-specialist teams — the site crew at JSW, the clinical staff at the dental practice, study groups at Deakin — the same principle applies. You match your communication to what the other person needs to act on, not to what you know. That's what makes collaboration efficient rather than just collegial.</p>
+          </div>
+        </div>
+
+        <div class="qa-item">
+          <div class="q-label">Q 07 — Workload Management</div>
+          <div class="q-text">How do you manage multiple tenders, estimates, or competing project deadlines?</div>
+          <div class="a-text">
+            <p>At JSW, I was managing multiple active procurement streams concurrently — settling SRNs for live subcontractor packages, running new tendering cycles, and maintaining the procurement register across all of them simultaneously. I used MS Project to track each stream against its milestone and built internal buffers before formal submission dates, so a single delayed input didn't collapse the whole submission.</p>
+            <p>The rule I applied then and still apply is to front-load the uncertainty. The items that could cause a delay — a missing specification, an unclear drawing, a subcontractor who hasn't returned pricing — get chased first, because they're the ones you can't recover at the last hour. The straightforward take-offs and document preparation fill the remaining time. Risk management is time management in construction commercial roles.</p>
+            <p>At Deakin, running a full-time postgraduate programme while working part-time demanded exactly the same discipline. I finished the MCM with a 75.5 WAM while managing the dental practice schedule and completing an industry research project. That required consistent structure week to week, not heroics at deadline. I'd rather surface a risk to a senior early and solve it with time than absorb it silently and miss the submission window.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── SECTION 04 ── -->
+    <div id="s04" class="panel">
+      <div class="section-eyebrow">Section 04</div>
+      <div class="section-title">Objection Killers</div>
+      <div class="section-desc">The five hardest questions you'll face — written exactly as an interviewer would ask them. Read these before every interview, not just once. Click each card to expand the answer.</div>
+
+      <!-- OBJ 01 — VISA -->
+      <div class="objection-card">
+        <div class="obj-header" onclick="toggleObj(this)">
+          <div class="obj-title-wrap">
+            <span class="obj-badge ob-coral">Most Critical</span>
+            <span class="obj-q">You're on a temporary 485 visa. What happens when it expires in 2029 — are you going to leave?</span>
+          </div>
+          <span class="obj-chevron">▼</span>
+        </div>
+        <div class="obj-body">
+          <p>I'm on a Subclass 485 Temporary Graduate visa with full working rights until 2029 — that's three years of unrestricted right to work for any employer, in any role, with no sponsorship cost or paperwork required from your side. For context, a lot of Australian citizens change employers more frequently than that.</p>
+          <p>My plan beyond 2029 is permanent residency. My VETASSESS skills assessment — completed in March this year as a Certified Construction Project Manager — is the first formal step in that pathway. The next step is a strong local construction employment record, which is exactly what this role would give me. So I'm not just motivated to perform here — I have a direct personal reason to build a strong employment history in Australian construction quickly and to stay committed to the industry. My visa timeline and my career goal are aligned, not in conflict.</p>
+          <p>I'm not asking you to take a risk on someone who might leave. I'm asking you to invest in someone who has every reason to make this work — and who has already invested significantly in time, money, and qualification to be exactly where I'm sitting right now.</p>
+          <div class="tip tip-coral">
+            <div class="tip-label">⚑ Critical — Deliver This Without Hesitation</div>
+            Visa questions feel like traps but they're mostly about risk perception. Your job is to make the calculation feel safe: three years of full work rights, a formal credential that starts the PR pathway, and a personal reason to stay and perform. Say it calmly, make eye contact, and move forward. Hesitation or hedging is the thing that signals risk — not the visa itself.
+          </div>
+        </div>
+      </div>
+
+      <!-- OBJ 02 — NO LOCAL CONSTRUCTION EXPERIENCE -->
+      <div class="objection-card">
+        <div class="obj-header" onclick="toggleObj(this)">
+          <div class="obj-title-wrap">
+            <span class="obj-badge ob-amber">Experience Gap</span>
+            <span class="obj-q">You've never worked in an Australian construction role. How do we know you'll be job-ready from day one?</span>
+          </div>
+          <span class="obj-chevron">▼</span>
+        </div>
+        <div class="obj-body">
+          <p>That's fair, and I want to answer it honestly rather than deflect. I haven't been on an Australian construction site yet. But I think there are a few things worth separating out.</p>
+          <p>The first is tools. AutoCAD, Revit, SAP, Ariba, CostX, Bluebeam — these are not Indian tools. They're the same platforms Australian contractors use, and I've worked in them professionally at JSW or studied them in a construction context at Deakin. The workflows are the same. The commercial discipline is the same — procurement, tendering, SRN reconciliation, budget variance control. I didn't do these things in a classroom exercise. I did them in a live commercial environment with real financial exposure at JSW.</p>
+          <p>The second is Australian context. I've spent two years working in Geelong, directly with Australian clients and colleagues every day, understanding how people here communicate expectations, give feedback, and structure professional relationships. That's two years of cultural calibration that most international applicants don't have before their first Australian construction interview. My Deakin MCM was also delivered in an Australian university with Australian industry practitioners and case studies — not just theoretical content.</p>
+          <p>What I don't have is a completed Australian project on my CV. That's the honest answer. What I'm asking for is the chance to start building that record — with a background that's stronger than most entry-level local candidates, and a clear commitment to grow fast once I'm in the role.</p>
+        </div>
+      </div>
+
+      <!-- OBJ 03 — SOFTWARE GAP -->
+      <div class="objection-card">
+        <div class="obj-header" onclick="toggleObj(this)">
+          <div class="obj-title-wrap">
+            <span class="obj-badge ob-blue">Software Gap</span>
+            <span class="obj-q">We use Bluebeam and CostX at high volume every day. You've listed them — but how confident are you actually?</span>
+          </div>
+          <span class="obj-chevron">▼</span>
+        </div>
+        <div class="obj-body">
+          <p>I want to be straight rather than oversell this, because the accuracy of my answer here is itself a signal about how I'll handle commercial documentation on the job.</p>
+          <p>CostX — I covered it in my Deakin Cost Planning and Strategic Construction Procurement units and used it for academic QTO exercises. I'm comfortable with the core workflow: setting up a project, importing drawings, running measurements, generating reports. I'm not at the speed of someone who's been using it daily for two years, but I understand the logic and the interface, and I know what a take-off process is meant to produce. What I need is repetitions to build speed on the platform specifically.</p>
+          <p>Bluebeam — I've listed this as intermediate, which is accurate. I can mark up drawings, manage document sets, and run basic measurements. Velocity on high-volume take-offs is where I'd grow the fastest in the first few weeks.</p>
+          <p>SAP and Ariba, by contrast, I used daily in a live commercial environment at JSW — processing hundreds of procurement documents under deadline and audit pressure. Those are enterprise-grade systems that most Australian construction graduates have never touched. I think that counts significantly on the technical credibility side.</p>
+          <p>I'm not going to tell you I'm a power user on tools where I'm not. What I will tell you is that I pick up structured software quickly, that I understand the commercial context these tools sit in, and that being honest about my current level is a better signal about my accuracy under pressure than overclaiming.</p>
+          <div class="tip tip-blue">
+            <div class="tip-label">Preparation — Do This Before Every Interview</div>
+            Spend 2–3 hours in Bluebeam Revu doing a practice QTO on a set of freely available construction drawings before your interview. Have one specific thing you measured ready to reference — it demonstrates initiative and turns "I'm intermediate" into "I've been preparing actively."
+          </div>
+        </div>
+      </div>
+
+      <!-- OBJ 04 — INDIA BACKGROUND -->
+      <div class="objection-card">
+        <div class="obj-header" onclick="toggleObj(this)">
+          <div class="obj-title-wrap">
+            <span class="obj-badge ob-teal">Context</span>
+            <span class="obj-q">Indian construction is quite different from what we do here — different standards, relationships, procurement culture. How does your experience actually transfer?</span>
+          </div>
+          <span class="obj-chevron">▼</span>
+        </div>
+        <div class="obj-body">
+          <p>The honest answer is: some of it transfers directly, and some of it I'll be learning as I go. I think that framing is more credible than claiming everything translates perfectly.</p>
+          <p>What transfers directly: the commercial discipline. JSW is one of India's largest privately held conglomerates, and the procurement workflows I ran — SAP, Ariba, competitive tendering for specialist subcontractors, SRN reconciliation — were to enterprise standards. The pressure to hold budgets, document everything, and challenge over-billing before sign-off is the same pressure that exists in Australian contracting. The accountability structure was no less rigorous, and the scale — 10+ subcontractor packages, 200+ SRNs, a 2.2-mile boundary wall — is not small.</p>
+          <p>What I'll be learning: Australian-specific standards, local supplier and subcontractor relationships, tendering documentation conventions, and the particular contract structures common in the Victorian market. My Deakin MCM gave me the framework — the degree covers Australian construction law, procurement strategy, and industry practice — but I know that degree knowledge and live experience are different things.</p>
+          <p>I'm not walking in thinking I know how everything is done here. I'm walking in with a foundation that's stronger than most entry-level candidates and a clear expectation that the first six months is about applying that foundation in a new context and learning what I don't yet know. That's a realistic framing — and I'd rather give you that than an answer that overstates my familiarity with things I haven't actually done in Australia yet.</p>
+        </div>
+      </div>
+
+      <!-- OBJ 05 — CONSTRUCTION GAP SINCE 2023 -->
+      <div class="objection-card">
+        <div class="obj-header" onclick="toggleObj(this)">
+          <div class="obj-title-wrap">
+            <span class="obj-badge ob-amber">Timeline</span>
+            <span class="obj-q">You left construction in late 2023 — that's over two years ago. Why should I believe your technical skills are still current?</span>
+          </div>
+          <span class="obj-chevron">▼</span>
+        </div>
+        <div class="obj-body">
+          <p>I understand why the timeline looks like a gap — but the two years between JSW and now were not a pause in construction knowledge. They were the period I spent completing a full-time Master of Construction Management at Deakin University, one of Australia's leading construction management programmes.</p>
+          <p>From April 2024 through February 2026, the programme covered cost planning, procurement strategy, construction law, BIM, project risk, and construction research — not as background subjects, but as the core of a degree specifically designed to professionalise construction management practice in the Australian context. I graduated with a 75.5 WAM and High Distinctions in the three units most directly relevant to estimating and CA roles: Industry Practice Planning, Construction Management Practice, and Construction Research Project. The tools I learned — CostX, Bluebeam, BIM workflows — came from this degree, not from a role three years ago. That work is recent.</p>
+          <p>The commercial instincts from JSW are also not something that fades in two years. Settling 200-plus SRNs, managing live tendering under budget pressure, and identifying contractor over-billing — that kind of experience doesn't become stale. It becomes a foundation. The MCM built the Australian framework on top of it. I'm not picking up where I left off in 2023. I'm starting the Australian chapter with considerably more in place than I had then.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ── SECTION 05 ── -->
+    <div id="s05" class="panel">
+      <div class="section-eyebrow">Section 05</div>
+      <div class="section-title">Preparation Kit</div>
+      <div class="section-desc">What to bring, what to prepare, and what to have ready to show — built for estimating, contract administration, and junior engineering roles. You're applying without local construction experience, which means physical evidence closes the gap that a reference list can't.</div>
+
+      <div class="card">
+        <div class="card-label">What to Include — 6 Items</div>
+        <div class="checklist-item"><div class="check-box"></div><div><strong>Deakin Transcript — printed.</strong> Bring a copy and know which units map to the role you're interviewing for. For estimating and CA: Cost Planning, Strategic Construction Procurement, Industry Practice Planning, Construction Management Practice. Be ready to reference a specific assignment or outcome from at least one unit — not just the unit name.</div></div>
+        <div class="checklist-item"><div class="check-box"></div><div><strong>VETASSESS Certificate — printed.</strong> This is a government-issued formal skills assessment confirming your Indian engineering background meets Australian industry standards. Most candidates competing with you won't have this. Have it visible near the top of your folder. It answers the "is your background relevant here?" question with a document, not just words.</div></div>
+        <div class="checklist-item"><div class="check-box"></div><div><strong>A sample quantity take-off or cost schedule.</strong> If you completed any QTO exercises at Deakin — even academic ones — clean up one and bring a printed version. A visual proof point showing your measurement methodology, your unit rate application, and your totalling approach is more convincing than describing your process verbally. If you've done any Bluebeam practice take-offs before this interview, those count too.</div></div>
+        <div class="checklist-item"><div class="check-box"></div><div><strong>A brief procurement workflow summary from JSW.</strong> A one-page written summary of the SRN reconciliation process you managed — the steps, the tools, the check points — serves as evidence of your commercial literacy in the absence of a local employer reference. It also gives the interviewer something concrete to discuss rather than asking you to describe everything from memory.</div></div>
+        <div class="checklist-item"><div class="check-box"></div><div><strong>A JSW reference contact (or reference letter).</strong> You mentioned having a reference letter in your intake — bring a printed copy and know your JSW manager's full name, role title, and contact details. Brief them before your interview on the role you're targeting so they can speak to the relevant parts of your work. Australian employers sometimes ask for referee details on the day.</div></div>
+        <div class="checklist-item"><div class="check-box"></div><div><strong>Your resume — printed, one clean copy.</strong> Even in a digital application process, bringing a physical copy signals preparation. Confirm the visa section is visible on the first page and your VETASSESS credential is in the first scan. If your current resume has the dental practice listed before JSW, correct that before printing.</div></div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">Format and What to Bring</div>
+        <div class="checklist-item"><div class="check-box"></div><div>Bring everything in a single A4 folder — not loose sheets. Order: resume on top, then transcript, then VETASSESS certificate, then any work samples. Organisation signals competence before you've said a word.</div></div>
+        <div class="checklist-item"><div class="check-box"></div><div>If you have digital samples — a CostX output, a Bluebeam markup, a procurement schedule from Deakin coursework — have them accessible on your laptop or phone. Ask at the start of the interview whether there's a screen you can use if relevant. Showing something is always better than describing it.</div></div>
+        <div class="checklist-item"><div class="check-box"></div><div>Arrive 10 minutes early. The construction industry runs on punctuality. Arriving late — even by five minutes — creates a positioning problem before you've sat down. If you're travelling from Geelong to Melbourne, build in extra time for traffic and parking. Do not be the candidate who texts "running five minutes late."</div></div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">Why This Section Matters for This Application</div>
+        <div class="tip tip-terra">
+          <div class="tip-label">Preparation Note</div>
+          You are applying for entry-level roles without a completed Australian construction project to your name. Every local candidate can point to a domestic employer reference. You need to substitute physical proof points for what a reference list can't yet provide. A printed VETASSESS certificate, a sample QTO, and a procurement workflow summary give the interviewer something tangible that supports your verbal claims. The more concrete evidence you put in the room, the narrower the gap between "candidate who says she can do this" and "candidate who has shown she can do this." That is the game you are playing until you have an Australian construction role on your CV.
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SECTION 06 ── -->
+    <div id="s06" class="panel">
+      <div class="section-eyebrow">Section 06</div>
+      <div class="section-title">Ask These</div>
+      <div class="section-desc">Five questions that signal you're thinking like a hire, not just an applicant. Four things you must never ask. Adapt the five to the specific company based on your research — the structure holds, the specifics should reflect what you found.</div>
+
+      <div class="card">
+        <div class="card-label">5 Questions to Ask — In Roughly This Order</div>
+
+        <div class="ask-item">
+          <div class="ask-num">01</div>
+          <div class="ask-content">
+            <div class="ask-q">"How does the estimating or CA team handle the handover from pre-construction to site delivery — is there a formal process, or does it vary by project?"</div>
+            <div class="ask-why">Signals that you understand the pre-construction to site interface — a major stress point in construction delivery — and that you're already thinking about where you'd sit in that workflow. It's not a question a passive applicant asks. It's a question a commercial-minded hire asks.</div>
+          </div>
+        </div>
+
+        <div class="ask-item">
+          <div class="ask-num">02</div>
+          <div class="ask-content">
+            <div class="ask-q">"What does the software stack look like for estimating and document control — and is there structured training in the first few weeks, or is it more learning alongside the senior team?"</div>
+            <div class="ask-why">Shows you've thought practically about your onboarding and that you're self-aware about the learning curve without being apologetic about it. It signals that you're ready to invest in getting up to speed quickly — which is exactly what you want them to believe. It also gives you information you need before you start.</div>
+          </div>
+        </div>
+
+        <div class="ask-item">
+          <div class="ask-num">03</div>
+          <div class="ask-content">
+            <div class="ask-q">"Is there a consistent type of project coming through right now, or is the pipeline varied — and does that change what the entry-level role focuses on day to day?"</div>
+            <div class="ask-why">Demonstrates that you understand project pipelines affect how junior resource is deployed, and that you're genuinely interested in the shape of the actual work — not just the opportunity. Interviewers notice when candidates ask about the real role rather than the marketing version of it.</div>
+          </div>
+        </div>
+
+        <div class="ask-item">
+          <div class="ask-num">04</div>
+          <div class="ask-content">
+            <div class="ask-q">"How do senior estimators or project engineers typically give feedback on take-off accuracy in the early months — is there a formal review before work goes up the chain?"</div>
+            <div class="ask-why">Signals that you care about quality control and that you want to learn properly — not just complete tasks. It mirrors "structured learning and development" language from the JDs you're applying to, and shows you're the kind of junior hire who improves fast rather than just avoiding mistakes.</div>
+          </div>
+        </div>
+
+        <div class="ask-item">
+          <div class="ask-num">05</div>
+          <div class="ask-content">
+            <div class="ask-q">"What would success look like in this role at the six-month mark — and what would tell you that the hire was the right decision?"</div>
+            <div class="ask-why">The strongest closing question in any interview for any role. It invites the interviewer to define what they actually need from this hire — and gives you a real-time opportunity to connect your specific background to that definition. It also signals that you're already thinking about outcomes, not just about getting the job.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">Never Ask These</div>
+        <div class="never-item"><span class="never-x">✕</span><div>Anything that shows you didn't research the company — "What kind of projects do you typically work on?" is the classic version. Know this from the JD and any public information before you walk in. Walking in without this research is the fastest way to read as unserious.</div></div>
+        <div class="never-item"><span class="never-x">✕</span><div>"Is there flexibility to work from home or remotely?" Estimating and CA roles in construction are predominantly office-based with regular site visits. Asking about remote work in a first interview in this sector signals that you've either misunderstood the role or that your priorities are misaligned with it.</div></div>
+        <div class="never-item"><span class="never-x">✕</span><div>Salary questions before the employer raises them — especially in a first interview. Your range is AUD 70–75K. Let them bring it up. If they ask directly, confirm that range clearly and add that you're open to discussion given this is your first local construction role. Don't lead with it.</div></div>
+        <div class="never-item"><span class="never-x">✕</span><div>Asking nothing — "No, I think you've covered everything" is not an answer. You always have questions. If something you planned to ask came up naturally during the conversation, tell them that and ask the one remaining thing you genuinely want to know. Going silent at question time reads as disengaged.</div></div>
+      </div>
+    </div>
+
+    <!-- ── SECTION 07 ── -->
+    <div id="s07" class="panel">
+      <div class="section-eyebrow">Section 07</div>
+      <div class="section-title">Close Strong</div>
+      <div class="section-desc">How to land the closing moment — and what to do in the twenty-four hours after you walk out.</div>
+
+      <div class="close-block">
+        <div class="cb-label">Closing Script — Say This Before You Stand Up</div>
+        <div class="cb-text">
+          <p>I want to be direct about where I stand: I'm genuinely interested in this role, and what came through in our conversation today reinforced that. Specifically, <span class="fill">[something concrete from the interview — a project type they described, a team culture detail they mentioned, a challenge they explained]</span> — that's exactly the kind of environment I'm ready to work in, and I believe the combination of my procurement background at JSW, my MCM from Deakin, and the commercial tools I've been working with gives me a foundation that most entry-level candidates for this role won't have.</p>
+          <p>I want to be honest about one thing: I'm on a 485 visa, and I don't have a completed Australian construction project on my CV yet. I know those are the two things you'll be weighing. I've tried to address both directly today. The visa has a clear answer — three years of full work rights, a PR pathway through my VETASSESS assessment, and a personal reason to build a strong local track record quickly. The local experience gap is real, but my foundation is stronger than a fresh local graduate's, and I'm ready to demonstrate that in the first six months. The question is whether that's the kind of bet you're willing to make.</p>
+          <p>What do the next steps look like from your side?</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-label">After the Interview — Same Day</div>
+        <div class="checklist-item"><div class="check-box"></div><div>Send a brief, specific follow-up email within four hours. Reference one thing from the conversation directly — not a generic "thank you for your time." One paragraph is enough. The goal is to be memorable for the right reason, not persistent for the wrong one.</div></div>
+        <div class="checklist-item"><div class="check-box"></div><div>If you mentioned a work sample, a Deakin project, or a procurement summary you'd share — send it now. Attaching it promptly demonstrates exactly the follow-through discipline you described in the interview. If you didn't mention it, attach it anyway with a one-line note explaining its relevance.</div></div>
+        <div class="checklist-item"><div class="check-box"></div><div>Write down the interviewer's name and title, the questions that challenged you most, and one thing you'd answer differently next time. These are your preparation notes for round two — and for the next interview if this one doesn't progress.</div></div>
+      </div>
+
+      <div class="close-block">
+        <div class="cb-label">The Last Word — Read This the Morning Of</div>
+        <div class="cb-text">
+          <p>You came to Australia with an Indian engineering degree, 18 months of live construction commercial experience at one of the country's largest infrastructure companies, and a plan. You completed a full-time Master of Construction Management — 75.5 WAM — while working part-time to support yourself, and finished with High Distinctions in the three units most directly relevant to the roles you're interviewing for. You then sat and passed a VETASSESS Certified Construction Project Manager assessment, which formally confirmed that your background meets Australian industry standards. None of that happened by accident.</p>
+          <p>The two things that will come up in every interview — the visa and the absence of an Australian construction project — are real, and you now know exactly how to address them. They are not disqualifiers. They are context. Every hire is a calculated risk. Your job is to make the calculation legible: three years of full work rights, a PR pathway that makes loyalty rational, a procurement background that most local graduates can't match, and a degree that trained you specifically for this market. That is not a weak application. It is a specific one with specific evidence behind it.</p>
+          <p>You have applied across every platform, changed your resume multiple times, and kept going through months without return. The positioning is now correct. Walk in ready. You have considerably more to offer than your current return rate suggests — and the interviews ahead are the chance to make that visible.</p>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end .main -->
+</div><!-- end .layout -->
+
+<script>
+function show(id, el) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-item, .mob-nav-item').forEach(n => n.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  if (el) el.classList.add('active');
+  // Sync sidebar + mobile nav
+  const onclickVal = "show('" + id + "',this)";
+  document.querySelectorAll('.nav-item, .mob-nav-item').forEach(item => {
+    if (item.getAttribute('onclick') === onclickVal && item !== el) {
+      item.classList.add('active');
+    }
+  });
+}
+
+function toggleObj(header) {
+  const body = header.nextElementSibling;
+  const isOpen = body.classList.contains('open');
+  document.querySelectorAll('.obj-body').forEach(b => b.classList.remove('open'));
+  document.querySelectorAll('.obj-header').forEach(h => h.classList.remove('open'));
+  if (!isOpen) {
+    body.classList.add('open');
+    header.classList.add('open');
+  }
+}
+</script>
+</body>
+</html>
